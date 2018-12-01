@@ -1,4 +1,4 @@
+* Project re-setup. Yarn, babel transpiler, linter. 
 * Production Dead Code Cleanup 
-* Linter 
 * Boundaries Fix 
 * Refactor 
