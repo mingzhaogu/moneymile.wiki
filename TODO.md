@@ -1,4 +1,4 @@
-Production Dead Code Cleanup 
-Linter 
-Boundaries Fix 
-Refactor 
+* Production Dead Code Cleanup 
+* Linter 
+* Boundaries Fix 
+* Refactor 
